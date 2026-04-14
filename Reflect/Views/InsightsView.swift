@@ -134,7 +134,7 @@ struct InsightsView: View {
                             HStack(alignment: .top, spacing: 6) {
                                 Image(systemName: "checkmark.circle.fill")
                                     .font(.caption)
-                                    .foregroundStyle(.moodGrateful)
+                                    .foregroundStyle(Color.moodGrateful)
                                 Text(pattern)
                                     .font(.caption)
                             }

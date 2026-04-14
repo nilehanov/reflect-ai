@@ -121,7 +121,7 @@ struct EntryDetailView: View {
                             HStack(alignment: .top, spacing: 8) {
                                 Image(systemName: "leaf.fill")
                                     .font(.caption)
-                                    .foregroundStyle(.moodGrateful)
+                                    .foregroundStyle(Color.moodGrateful)
                                 Text(item)
                                     .font(.subheadline)
                             }
@@ -138,7 +138,7 @@ struct EntryDetailView: View {
                             HStack(alignment: .top, spacing: 8) {
                                 Image(systemName: "circle.fill")
                                     .font(.system(size: 6))
-                                    .foregroundStyle(.moodAnxious)
+                                    .foregroundStyle(Color.moodAnxious)
                                     .padding(.top, 5)
                                 Text(item)
                                     .font(.subheadline)
