@@ -1,0 +1,25 @@
+Write freely. Understand deeply. A private AI journal that analyzes your mood, themes, and emotions — entirely on your device.
+
+Reflect uses Apple's on-device AI to turn your daily journal entries into meaningful insights. Write what's on your mind, then let AI extract your mood, emotions, gratitude, concerns, and personalized reflection prompts.
+
+Features:
+- Write freely in a calming, distraction-free editor
+- AI mood analysis extracts emotions, themes, and gratitude
+- Personalized reflection prompts for deeper self-awareness
+- Mood trends and weekly summaries track your emotional patterns
+- Beautiful mood badges and color-coded insights
+- 100% on-device AI — nothing leaves your iPhone
+- SwiftData storage — your journal is yours alone
+
+How It Works:
+1. Write your journal entry — no structure required
+2. Tap Analyze to let on-device AI read your entry
+3. See your mood, emotions, themes, gratitude, and concerns
+4. Get a personalized reflection prompt
+5. Track mood trends over time in the Insights tab
+
+Built for anyone who journals — or wants to start. Reflect helps you notice emotional patterns, celebrate gratitude, and address concerns you might otherwise overlook.
+
+Requires Apple Intelligence (iPhone 16 or later with iOS 26).
+
+One price. No subscriptions. No ads. Complete privacy.

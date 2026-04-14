@@ -1,0 +1,10 @@
+app_identifier "com.nilehanov.reflect"
+username "nile.hanov@gmail.com"
+team_id "KWQTH8W4TL"
+force true
+skip_binary_upload true
+overwrite_screenshots true
+submit_for_review false
+automatic_release false
+precheck_include_in_app_purchases false
+skip_screenshots false

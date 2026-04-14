@@ -1,0 +1,57 @@
+name: Reflect
+options:
+  bundleIdPrefix: com.nilehanov
+  deploymentTarget:
+    iOS: "26.0"
+  developmentLanguage: en
+settings:
+  base:
+    SWIFT_VERSION: "5"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: 1
+targets:
+  Reflect:
+    type: application
+    platform: iOS
+    sources:
+      - Reflect
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nilehanov.reflect
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: KWQTH8W4TL
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS: YES
+    info:
+      path: Reflect/Info.plist
+      properties:
+        CFBundleIconName: AppIcon
+        CFBundleDisplayName: Reflect
+        LSApplicationCategoryType: public.app-category.healthcare-fitness
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        "UISupportedInterfaceOrientations~ipad":
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    scheme:
+      testTargets:
+        - ReflectTests
+  ReflectTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - ReflectTests
+    dependencies:
+      - target: Reflect
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nilehanov.reflect.tests
+        GENERATE_INFOPLIST_FILE: YES
